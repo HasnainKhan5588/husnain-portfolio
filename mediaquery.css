@@ -1,0 +1,107 @@
+@media (max-width: 768px) {
+
+
+    section {
+        margin: 0;
+        padding: 0;
+
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 60px;
+        background: #fff;
+        flex-direction: column;
+        gap: 20px;
+        width: 200px;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        transition: right 0.3s ease;
+
+    }
+
+
+
+    .nav-links a {
+        font-weight: 500;
+    }
+
+    .nav-links.show {
+        right: 0;
+        display: flex;
+
+    }
+
+    .toggle-menu {
+        display: flex;
+
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+
+
+    }
+
+    .hero-content {
+        order: 2;
+    }
+
+    .hero-image {
+        order: 1;
+    }
+
+    .hero-content .btn {
+        width: 100%;
+    }
+
+    .about {
+        padding-top: 2rem;
+        /* small top space */
+    }
+
+    .about-container {
+        text-align: center;
+    }
+
+    .about-container .about-image {
+        display: none;
+        /* hide image on small screens */
+    }
+
+    .about .btn {
+        width: 100%;
+    }
+
+
+    .skills-container {
+        width: 90%;
+        gap: 1rem;
+    }
+
+    .skill-circle {
+        flex: 0 0 80%;
+        max-width: none;
+    }
+
+
+
+    .arrow.left {
+        left: 0;
+    }
+
+    .arrow.right {
+        right: 0;
+    }
+
+
+
+
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+}

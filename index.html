@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasnain Khan Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaquery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Hasnain</div>
+
+            <!-- Hamburger icon -->
+            <div class="toggle-menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home"><i class="fas fa-house"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+                <li><a href="#Projects"><i class="fas fa-laptop-code"></i> Projects</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <!-- Hero section -->
+    <section id="home" class="hero section-animate">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Hasnain Khan</span> 👋</h1>
+            <h2>I am <span id="typing"></span></h2>
+            <p>A passionate Web Developer learning and building creative projects.</p>
+            <a href="#Projects" class="btn">View My Work</a>
+        </div>
+        <div class="hero-image">
+            <img src="./assets/profile/hasnain.jpg" alt="Hasnain Khan">
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section class="about section-animate" id="about">
+        <div class="about-container">
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p>
+                    Hi, I'm <span class="highlight">Hasnain</span> 👋 <br><br>
+                    I'm a passionate <strong>Web Developer</strong> and
+                    <strong>Software Engineering student</strong> who loves turning ideas into
+                    beautiful and functional web experiences.
+                    <br><br>
+                    I enjoy building projects with modern tools like <strong>JavaScript</strong> and
+                    <strong>React</strong>, constantly learning new technologies, and pushing myself
+                    to grow every day. 🚀
+                </p>
+                <a href="#Projects" class="btn">See My Projects</a>
+            </div>
+            <div class="about-image">
+                <img src="./assets/profile/hasnain.jpg" alt="Hasnain">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skill section -->
+    <section class="skills section-animate" id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-wrapper">
+            <button class="arrow left" id="leftArrow">&#10094;</button>
+
+            <div class="skills-container" id="skillsContainer">
+                <div class="skill-circle" data-percent="90">
+                    <svg>
+                        <circle cx="80" cy="80" r="70"></circle>
+                        <circle cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span>90%</span>
+                    <p>HTML</p>
+                </div>
+
+                <div class="skill-circle" data-percent="85">
+                    <svg>
+                        <circle cx="80" cy="80" r="70"></circle>
+                        <circle cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span>85%</span>
+                    <p>CSS</p>
+                </div>
+
+                <div class="skill-circle" data-percent="75">
+                    <svg>
+                        <circle cx="80" cy="80" r="70"></circle>
+                        <circle cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span>75%</span>
+                    <p>JavaScript</p>
+                </div>
+
+                <div class="skill-circle" data-percent="65">
+                    <svg>
+                        <circle cx="80" cy="80" r="70"></circle>
+                        <circle cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span>65%</span>
+                    <p>React</p>
+                </div>
+
+                <div class="skill-circle" data-percent="80">
+                    <svg>
+                        <circle cx="80" cy="80" r="70"></circle>
+                        <circle cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span>80%</span>
+                    <p>Git/GitHub</p>
+                </div>
+
+                <div class="skill-circle" data-percent="70">
+                    <svg>
+                        <circle cx="80" cy="80" r="70"></circle>
+                        <circle cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span>70%</span>
+                    <p>Tailwind CSS</p>
+                </div>
+                <div class="skill-circle" data-percent="75">
+                    <svg>
+                        <circle cx="80" cy="80" r="70"></circle>
+                        <circle cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span>75%</span>
+                    <p>Bootstrap CSS</p>
+                </div>
+            </div>
+
+            <button class="arrow right" id="rightArrow">&#10095;</button>
+        </div>
+    </section>
+
+
+    <!-- project section -->
+    <section class="projects section-animate" id="Projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <div class="project-card">
+                <img src="./assets/projects/react-pass-gen.jpeg" alt="React Password Generator">
+                <h3>React Password Generator</h3>
+                <p>A secure password generator built with React.js with copy and strength checker features.</p>
+                <div class="project-btns">
+                    <a href="https://github.com/HasnainKhan5588/React-Password-Generator" target="_blank"
+                        class="btn">Code</a>
+                    <a href="https://react-password-generator-ochre.vercel.app/" target="_blank"
+                        class="btn btn-live">Live</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <img src="./assets/projects/analog-clock.jpeg" alt="Analog Clock">
+                <h3>Analog Clock</h3>
+                <p>A stylish analog clock built using HTML, CSS, and JavaScript.</p>
+                <div class="project-btns">
+                    <a href="https://github.com/HasnainKhan5588/Anolog-Clock" target="_blank" class="btn">Code</a>
+                    <a href="https://anolog-clock-mdb4.vercel.app/" target="_blank" class="btn btn-live">Live</a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <img src="./assets/projects/github-finder.png" alt="GitHub Profile Finder">
+                <h3>GitHub Profile Finder</h3>
+                <p>A simple GitHub profile finder app using GitHub API calls, showing repos and details.</p>
+                <div class="project-btns">
+                    <a href="https://github.com/HasnainKhan5588/GitHUb-profile-finder-in-react" target="_blank"
+                        class="btn">Code</a>
+                    <a href="https://git-h-ub-profile-finder-in-react.vercel.app/" target="_blank"
+                        class="btn btn-live">Live</a>
+                </div>
+            </div>
+
+
+
+        </div>
+
+        <!-- All Repos Button -->
+        <div class="all-projects-btn section-animate">
+            <a href="https://github.com/HasnainKhan5588?tab=repositories" target="_blank" class="btn btn-all">
+                View All GitHub Repositories
+            </a>
+        </div>
+    </section>
+
+
+    <!-- contact section -->
+    <section class="contact section-animate" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-subtitle">Let's work together or just say hello 👋</p>
+
+            <div class="contact-wrapper">
+                <!-- contact form -->
+                <form class="contact-form"
+                    onsubmit="event.preventDefault(); alert('⚠️ Sorry, this form is not active. Please contact me directly at: muhammadhusnainafghan@gmail.com'); this.reset();">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+                    <button type="submit" class="btn submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+
+
+                <!-- contact info -->
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p><i class="fas fa-envelope"></i> muhammadhusnainafghan@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +92 335 5521404</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mardan, Pakistan</p>
+
+                    <div class="social-links">
+                        <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/yourusername" target="_blank"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com/yourusername" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- footer section -->
+    <footer class="footer section-animate">
+        <div class="container">
+            <h2 class="logo">Husnain.dev</h2>
+
+            <nav class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#Projects">Projects</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="social-links">
+                <a href="https://github.com/HasnainKhan5588" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/husnain-khan-dev/" target="_blank"><i class="fab fa-linkedin"></i>
+                    LinkedIn</a>
+                <a href="https://x.com/HasnainKhan8875" target="_blank"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+
+            <p class="copy">© 2025 Muhammad Hasnain. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
